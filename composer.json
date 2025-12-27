@@ -1,0 +1,17 @@
+{
+    "name": "pc/bank-e",
+    "autoload": {
+        "psr-4": {
+            "Src\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "elmasghatimohamed-cmd",
+            "email": "elmasghatimohamed@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
